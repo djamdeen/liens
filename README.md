@@ -1,7 +1,6 @@
 # Application — Link in Bio
 
 Sources de la page [djamdeen.github.io/links](https://djamdeen.github.io/links/).  
-Présentation générale du projet : [README à la racine du dépôt](../README.md).
 
 ## Prérequis
 

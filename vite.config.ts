@@ -4,7 +4,7 @@ import path from 'path';
 import { defineConfig } from 'vite';
 
 /** Nom du dépôt GitHub — utilisé comme base pour GitHub Pages */
-const REPO_NAME = 'links';
+const REPO_NAME = 'liens';
 
 export default defineConfig(({ mode }) => ({
   base: mode === 'production' ? `/${REPO_NAME}/` : '/',
