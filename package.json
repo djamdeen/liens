@@ -1,0 +1,36 @@
+{
+  "name": "djam-deen-link-in-bio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Page Link in Bio de Djam Deen — React, Vite, Tailwind CSS",
+  "author": "Djamal ALIDOU MADOUGOU <djamal.madougou@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/djamdeen/links.git"
+  },
+  "homepage": "https://djamdeen.github.io/links/",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port=3000",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port=4173",
+    "preview:pages": "vite preview --port=4173 --base /links/",
+    "lint": "tsc --noEmit",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.14",
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.0.4",
+    "tailwindcss": "^4.1.14",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.3"
+  }
+}
