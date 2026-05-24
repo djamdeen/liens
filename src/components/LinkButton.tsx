@@ -25,7 +25,7 @@ export function LinkButton({ link }: LinkButtonProps) {
           <span className="font-display tracking-tight text-sm sm:text-base">{link.title}</span>
         </div>
         <span className="text-[10px] font-bold uppercase tracking-widest bg-[#10002B]/10 px-2 py-0.5 rounded-full">
-          🚧 bientôt
+           bientôt
         </span>
       </div>
     );

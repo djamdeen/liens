@@ -18,7 +18,7 @@ export interface LinkItem {
 }
 
 /** URL publique GitHub Pages — à adapter si le dépôt est renommé */
-export const SITE_URL = 'https://djamdeen.github.io/links/';
+export const SITE_URL = 'https://djamdeen.github.io/liens/';
 
 export const LINKS_DATA: LinkItem[] = [
   {
